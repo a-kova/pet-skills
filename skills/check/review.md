@@ -7,7 +7,7 @@ The review that ends `/pet:implement` and makes up `/pet:check`. The caller prov
 - **scope**: `git diff <base>` (commits plus uncommitted changes) and `git log <base>..HEAD --oneline`, minus any file or commit the user took out of scope;
 - **covered**: what the caller already verified on this scope, or none.
 
-Approving the triage table is the user's permission to commit to the local branch.
+A settled triage (step 2) is the user's permission to commit to the local branch.
 
 ## Base
 
@@ -26,7 +26,7 @@ The first that applies:
    - **new issue**: real, but about code this diff didn't touch, or too big for this change.
    - **ignore**: a judgement call not worth acting on, or behaviour that `GLOSSARY.md` or the Settled decisions in `CODING_STANDARDS.md` define as intended (say why, quoting the line).
 
-   Show one table: `# | finding | file:line | source | action | why`, at the end of your final message. Wait for the user to approve or edit it.
+   Show one table: `# | finding | file:line | source | action | why`. The **fix now** and **ignore** rows stand as classified; the user settles only the **new issue** rows, each one either filed or fixed now. Ask about each with AskUserQuestion, one question per row (up to four), naming the finding and its file:line in the question, with "File issue" as the first option and "Fix now" as the second. Past four rows, ask in chat for the numbers to fix now instead. Any edit the user makes to other rows in an answer applies too. With no new issue rows, the triage is settled: go straight to Act.
 
 3. **Act.**
    - **fix now**: make the fixes (for many or large ones, a `model: sonnet` subagent with the list) and rerun the Code Quality checks in `CLAUDE.md`.

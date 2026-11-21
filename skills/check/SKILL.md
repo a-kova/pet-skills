@@ -6,7 +6,7 @@ model: opus
 argument-hint: "[#spec | base ref]"
 ---
 
-Review unpushed work (its commits, its uncommitted changes, or both) with the same review `/pet:implement` ends with: two axes, **spec** and **quality**, then every finding settled with the user: fix now, new issue, or ignore. Use it for work done outside `/pet:implement`; `/pet:implement` already reviews its own.
+Review unpushed work (its commits, its uncommitted changes, or both) with the same review `/pet:implement` ends with: two axes, **spec** and **quality**, then every finding triaged as fix now, new issue, or ignore, with the user deciding which new issues to fix now instead. Use it for work done outside `/pet:implement`; `/pet:implement` already reviews its own.
 
 ## Steps
 
