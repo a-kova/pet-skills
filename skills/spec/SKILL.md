@@ -20,7 +20,7 @@ Turn the user's idea into a **spec**: an issue that says what to build, leaves n
    - **Behaviour**: what the user sees and does, screen by screen or call by call.
    - **Edge cases**: empty and first-run states, offline, errors and retries, slow responses, permissions, platform differences, existing data, and anything specific to the area you found in the code.
    - **Out of scope**: what this spec deliberately leaves out.
-   - **Verification**: how we'll know it works. Decide which tests to write against the testing bar in `CLAUDE.md`: name each one (the behaviour it pins and the file it goes in), or settle that the spec needs none. A bug fix gets a test that fails before the fix. Every test is upkeep, so lean towards fewer. Check the repo for a test runner (`package.json` scripts, test config). When there is none, tell the user, and plan verification as lint, type-check and manual check steps.
+   - **Verification**: how we'll know it works. Decide which tests to write against the testing bar in `CLAUDE.md`: name each one (the behaviour it pins and the file it goes in), or settle that the spec needs none. A bug fix in code the bar covers gets a test that fails before the fix. Every test is upkeep, so lean towards fewer. Check the repo for a test runner (`package.json` scripts, test config). When there is none, tell the user, and plan verification as lint, type-check and manual check steps.
    - **Project sections**: anything the project's `CLAUDE.md` asks to settle while planning.
 
    Branch and release target are settled by the Git rules in `CLAUDE.md` at `/pet:implement`. They are not spec decisions.
