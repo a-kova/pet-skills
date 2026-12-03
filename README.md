@@ -29,7 +29,7 @@ Then open a Claude Code session in your repo and run `/pet:setup`. It asks a few
 | --- | --- | --- |
 | `/pet:setup` | Your session | Writes the project files below and creates the GitHub labels. |
 | `/pet:spec <idea or #issue>` | Opus | Interviews you and reads the code the change touches. After you approve a summary, it publishes a spec issue with technical notes, split into sub-issues when it's big. |
-| `/pet:implement <#spec, #issue or description>` | Your session, Opus reviewers | Builds each sub-issue, cleans it up with `simplify` and `code-comments`, commits it and closes the issue. Without technical notes, it writes a plan for your OK first. Two reviewers then check the result against the spec and for code quality, and you only decide, for each finding outside the change, whether to file it as an issue or fix it now. |
+| `/pet:implement <#spec, #issue or description>` | Your session, Opus reviewers | Builds and commits each sub-issue and closes its issue, then cleans up the whole change with `simplify` and `code-comments`. Without technical notes, it writes a plan for your OK first. Two reviewers then check the result against the spec and for code quality, and you only decide, for each finding outside the change, whether to file it as an issue or fix it now. |
 | `/pet:check [#spec or base]` | Opus | Runs the Code Quality checks and the same review on work you did without `/pet:implement`. |
 | `/pet:retro` | Your session | Proposes improvements to the skills, `CLAUDE.md` and `docs/agents/*`. |
 

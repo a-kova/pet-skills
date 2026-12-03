@@ -81,7 +81,7 @@ check. Look up what the rule catches before judging one.
 1. **Set the scope.** By default, use the comments the change added or
    edited: the diff against the base branch, including uncommitted work.
    When the user names files, use those files. Leave every other comment
-   alone.
+   alone. When the scope holds no comment, report that and stop.
 2. **Use a fresh reader for code this session wrote.** You remember why
    each comment was written. The next reader will not, and a subagent with
    no shared context will not either, so it judges the way that reader
