@@ -26,7 +26,7 @@ The first that applies:
    - **new issue**: real, but about code this diff didn't touch, or too big for this change.
    - **ignore**: a judgement call not worth acting on, or behaviour that `GLOSSARY.md` or the Settled decisions in `CODING_STANDARDS.md` define as intended (say why, quoting the line).
 
-   Show one table: `# | finding | file:line | source | action | why`. The **fix now** and **ignore** rows stand as classified; the user settles only the **new issue** rows, each one either filed or fixed now. Ask about each with AskUserQuestion, one question per row (up to four), naming the finding and its file:line in the question, with "File issue" as the first option and "Fix now" as the second. Past four rows, ask in chat for the numbers to fix now instead. Any edit the user makes to other rows in an answer applies too. With no new issue rows, the triage is settled: go straight to Act.
+   The **fix now** and **ignore** findings stand as classified; the user settles only the **new issue** ones, each either filed or fixed now. Ask about each with AskUserQuestion, one question per finding (up to four), naming the finding and its file:line in the question, with "File issue" as the first option and "Fix now" as the second. Past four, list them numbered in chat and ask which numbers to fix now instead. Any edit the user makes to other findings in an answer applies too. With no **new issue** findings, the triage is settled: go straight to Act.
 
 3. **Act.**
    - **fix now**: make the fixes (for many or large ones, a `model: sonnet` subagent with the list) and rerun the Code Quality checks in `CLAUDE.md`.
@@ -37,7 +37,7 @@ The first that applies:
 
 5. **Report**, in plain words:
    - where the work is: the branch it sits on and its commits, with nothing pushed;
-   - what is verified: the Code Quality checks and tests that passed;
+   - what is verified: the Code Quality checks and tests that passed, and every review finding with its file:line and outcome: fixed, filed (with the issue link) or ignored (with why);
    - what is not: the manual check steps from the spec's Verification (or steps you write when there is no spec), for the user to run before pushing;
    - anything still uncommitted in the working tree;
    - what pushing that branch deploys, per the project's `CLAUDE.md`.
