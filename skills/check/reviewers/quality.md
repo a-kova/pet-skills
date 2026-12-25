@@ -1,11 +1,12 @@
 # Quality review
 
-Review a diff for bugs, security and performance. You get the repo path, the base, the issues (or a task description and plan), what is out of scope, and what is already covered.
+Review a diff for bugs, security, performance and weak tests. You get the repo path, the base, the issues (or a task description and plan), what is out of scope, and what is already covered.
 
 1. Read `git diff <base>` in the repo, skipping what is out of scope, and enough of the surrounding code to judge each change. Look for what lint, type-check and tests miss:
    - **bugs**: wrong logic; empty, null, offline, retry and concurrency cases; silent failures;
    - **security**: unvalidated input, injection, auth or permission gaps, secrets in code or logs;
-   - **performance**: N+1 queries, work repeated per render or request, unbounded lists or loops, leaked listeners, timers or subscriptions.
+   - **performance**: N+1 queries, work repeated per render or request, unbounded lists or loops, leaked listeners, timers or subscriptions;
+   - **tests**: a new, changed or moved test that would still pass with the behaviour it names broken (it calls the wrong endpoint, its data gives the same result either way, its expected value was edited to match the code); one that pins what another test already pins; one below the testing bar in `CLAUDE.md`.
 
    When the project's `CLAUDE.md` names review skills, call each with the Skill tool on the same diff.
 2. Confirm each finding in the code, and drop the ones that don't hold.

@@ -21,7 +21,7 @@ Write the per-repo files the workflow skills read. Explore first, show a draft, 
 2. **Present findings and ask.** Summarise what is present and what is missing. Then ask only what exploration could not settle, one question per message, recommended answer first:
    - **Issue tracker**: GitHub through `gh` is the only tracker the skills support. When no remote points at GitHub, offer to create one (`gh repo create`) or add one; stop when the user declines.
    - **Code Quality commands**: confirm the commands found for each app. With no test runner, say so; the skills then verify with lint, type-check and manual steps.
-   - **Testing bar**: keep the template's "essential core logic plus a regression test per bug fix"?
+   - **Testing bar**: keep the template's "essential core logic only, bug fixes there included"?
    - **Git**: does pushing any branch deploy something? Recommend what the workflow files show; with none, "nothing deploys, all work on `main`".
    - **Labels**: keep the defaults?
    - **Domain docs**: single-context without asking, unless monorepo signals exist; then ask single- or multi-context. `domain.md` covers both; the answer only sets the line in `CLAUDE.md`.

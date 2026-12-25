@@ -6,7 +6,7 @@ After any code change, run lint, type-check and tests in each app the change tou
 <one line per app: cd <app> && <lint> && <type-check> && <format check> && <tests>>
 ```
 
-Which tests to write is decided while planning: `/pet:spec` names them in the spec's Verification section (an ad-hoc plan in `/pet:implement` does the same), and only those get written. This is a pet project, so the bar is low: test only essential core logic, plus a regression test for every bug fix. UI, wiring and glue code get none.
+Which tests to write is decided while planning: `/pet:spec` names them in the spec's Verification section (an ad-hoc plan in `/pet:implement` does the same), and only those get written. This is a pet project, so the bar is low: test only essential core logic, bug fixes there included. UI, wiring and glue code get none.
 
 ---
 
