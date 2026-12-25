@@ -22,8 +22,8 @@ The first that applies:
 1. **Review.** Start two subagents with `model: opus` in one message, one per brief in this skill's folder: `reviewers/quality.md` and `reviewers/spec.md`. Give each the brief's full path, the repo path, the base, the issues (listing the spec's other open sub-issues by number and title) or the task description and plan, the files and commits out of scope, and covered. Wait for both reports.
 
 2. **Triage.** Merge both reports and drop duplicates. Classify each finding:
-   - **fix now**: about code or behaviour this diff introduces.
-   - **new issue**: real, but about code this diff didn't touch, or too big for this change.
+   - **fix now**: real and small enough for this change, including in code this diff didn't touch.
+   - **new issue**: real, but too big for this change.
    - **ignore**: a judgement call not worth acting on, or behaviour that `GLOSSARY.md` or the Settled decisions in `CODING_STANDARDS.md` define as intended (say why, quoting the line).
 
    The **fix now** and **ignore** findings stand as classified; the user settles only the **new issue** ones, each either filed or fixed now. Ask about each with AskUserQuestion, one question per finding (up to four), naming the finding and its file:line in the question, with "File issue" as the first option and "Fix now" as the second. Past four, list them numbered in chat and ask which numbers to fix now instead. Any edit the user makes to other findings in an answer applies too. With no **new issue** findings, the triage is settled: go straight to Act.
